@@ -16,6 +16,7 @@ agent-artifacts/
 | Skill | Description | Trigger |
 |---|---|---|
 | [`think-with-me`](skills/think-with-me/SKILL.md) | A skill that allows AI to coach you through your own decisions, designs, and diagnoses instead of answering for you. Keeps a living thinking board and enforces one simple question per turn. | Explicit only (`/think-with-me`) |
+| [`task-preread`](skills/task-preread/SKILL.md) | Researches and writes a concise, cited pre-read brief to get you into flow before starting a task, meeting, design review, or reply. | Implicit or explicit (`/task-preread`) |
 
 ## Installing a skill
 

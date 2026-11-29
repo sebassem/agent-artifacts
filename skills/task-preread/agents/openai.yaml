@@ -1,0 +1,5 @@
+interface:
+  display_name: "Task Pre-Read"
+  short_description: "Researches and writes a concise, cited pre-read brief before starting a task"
+policy:
+  allow_implicit_invocation: true
