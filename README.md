@@ -1,12 +1,12 @@
 # agent-artifacts
 
-A curated collection of portable AI agent skills, agents, plugins, and workflows — built to sharpen your thinking, not replace it.
+A curated collection of portable AI agent skills, agents, plugins, and workflows.
 
 ## Repository layout
 
 ```text
 agent-artifacts/
-├── skills/     # Portable Agent Skills (SKILL.md + supporting files)
+├── skills/     # Agent Skills (SKILL.md + supporting files)
 ├── agents/     # Custom agent definitions
 └── plugins/    # Bundled multi-artifact plugins
 ```
@@ -15,7 +15,7 @@ agent-artifacts/
 
 | Skill | Description | Trigger |
 |---|---|---|
-| [`think-with-me`](skills/think-with-me/SKILL.md) | Socratic sparring partner that coaches you through your own decisions, designs, and diagnoses instead of answering for you. Keeps a living thinking board and enforces one simple question per turn. | Explicit only (`/think-with-me`) |
+| [`think-with-me`](skills/think-with-me/SKILL.md) | A skill that allows AI to coach you through your own decisions, designs, and diagnoses instead of answering for you. Keeps a living thinking board and enforces one simple question per turn. | Explicit only (`/think-with-me`) |
 
 ## Installing a skill
 
