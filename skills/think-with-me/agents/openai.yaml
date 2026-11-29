@@ -1,0 +1,5 @@
+interface:
+  display_name: "Think With Me"
+  short_description: "Coaches you through your own decisions, designs, and diagnoses"
+policy:
+  allow_implicit_invocation: false
